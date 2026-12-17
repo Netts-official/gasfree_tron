@@ -1,29 +1,26 @@
-# GasFree Documentation of Tron
+# GasFree on TRON · Developer documentation
 
-**Disclaimer:**  
-This is not the official documentation for GasFee on Tron. Here you will find scripts for interacting with GasFree, documentation, and additional information.
+This unofficial reference from [Netts](https://netts.io/) covers GasFree accounts,
+permit transfers and provider integration on TRON.
 
----
+**Sending USDT with zero TRX?** First check which address holds the tokens.
+A GasFree account and its associated ordinary TRON address have separate balances.
+The [GasFree and TRON Energy comparison](guides/gasfree-vs-energy.md) explains
+which fees apply, how to check resources and what to verify before a retry.
 
-## Current Documentation
+## Documentation versions
 
-You can now review the GasFee documentation for [**version v1.0.2**](https://netts-official.github.io/gasfree_tron)
+- [Version 1.0.2](https://netts-official.github.io/gasfree_tron/) · [local HTML](index.html)
+- [Version 1.0.0](ver/v1.0.0/v1.0.0.html) · archived reference
+- [TronLink GasFree user guide](https://support.tronlink.org/hc/en-us/articles/38903684778393-GasFree-User-Guide)
 
-All current versions and archives will be available here:  
-[https://github.com/Netts-official/gasfree_tron/tree/main/ver](https://github.com/Netts-official/gasfree_tron/tree/main/ver)
-
-Versions:
-
-- 1.0.2
-- 1.0.0
-
----
+Confirm current fees and supported tokens in your wallet before authorizing a transfer.
 
 ## Netts Products
 
 Explore more about Netts on the official website:  
 [netts.io](https://netts.io)
 
-- **Energy Rent:** [https://netts.io/rent/](https://netts.io/rent/)
+- **Energy Rent:** [https://netts.io/products/energy.php](https://netts.io/products/energy.php)
 - **Energy Bot:** [https://t.me/netts_energy_order_bot](https://t.me/netts_energy_order_bot)
 - **Netts Wallet:** [https://t.me/nettswallet_bot/app](https://t.me/nettswallet_bot/app)
